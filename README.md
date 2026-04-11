@@ -3,7 +3,7 @@
 I work full-time at Sinergium. In my free time, I study new things, ride a bike and lead a relatively active lifestyle.
 
 _Building scalable infrastructure and leading cross-functional teams._
-* Head of Infrastructure at Sinergium ← (ex) Head of Dev ← (ex) TeamLead
+* Head of Infrastructure at Sinergium ← (ex) Head of Dev ← (ex) TeamLead ← (ex) Backend ← (ex) Frontend
 * (ex) TeamLead Frontend Developer at G2R Company Ltd (AsiaOptom)
 * (ex) Frontend Developer at Borkover
 * (ex) Frontend Developer at Uralkam
