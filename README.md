@@ -1,6 +1,6 @@
 # Hi there 👋
 
-I work full-time at Sinergium. In my free time, I study new things, ride a bike and lead a relatively active lifestyle.
+I work full-time at Sinergium. In my free time, I study new things, ride a bike, and raise a Shiba Inu. 🐕
 
 _Building scalable infrastructure and leading cross-functional teams._
 * Head of Infrastructure at Sinergium (previously Head of Dev, TeamLead, Fullstack) / 4 years +
