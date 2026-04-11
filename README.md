@@ -1,9 +1,7 @@
 # Hi there 👋
 
 I work full-time at Sinergium. In my free time, I study new things, ride a bike and lead a relatively active lifestyle.
-* Head of Infrastructure at Sinergium
-* (ex) Head of Development at Sinergium
-* (ex) TeamLead Fullstack Developer at Sinergium
+* Head of Infrastructure at Sinergium ← (ex) Head of Dev ← (ex) TeamLead
 * (ex) TeamLead Frontend Developer at G2R Company Ltd (AsiaOptom)
 * (ex) Frontend Developer at Borkover
 * (ex) Frontend Developer at Uralkam
@@ -11,25 +9,24 @@ I work full-time at Sinergium. In my free time, I study new things, ride a bike 
 * (ex) System Administrator at Department of Education of Magnitogorsk. Center for advanced training and educational and methodical work. Department of Informatization
 
 ## Skills
-* HTML/CSS3 (flex, grid, BEM)
-* SASS (SCSS)
-* JavaScript (ES6+)
 * Django
 * Python
-* Little bit PHP
-* Little bit Laravel
-* Little bit NodeJS
-* Little bit ReactJS
-* Little bit express
-* Little bit SQL
-* Webpack
+* PHP
+* Laravel
+* SQL
 * Git
 * Github Actions
 * Gitlab CI
-* Little bit Zabbix
+* Zabbix
 * Docker
 * Linux (Debian, Ubuntu), macOS
-
+* HTML/CSS3 (flex, grid, BEM)
+* SASS (SCSS)
+* JavaScript (ES6+)
+* NodeJS
+* ReactJS
+* Webpack
+  
 <!--
 ## CV's
 * [linkedin.com](https://linkedin.com/in/vkgrd)
