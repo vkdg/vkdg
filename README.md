@@ -12,7 +12,6 @@ _Building scalable infrastructure and leading cross-functional teams._
 ## Skills
 * **Backend & Languages:** Python (Django), PHP (Laravel), JavaScript
 * **Infrastructure & DevOps:** Docker, Linux (Debian/Ubuntu), Gitlab CI, GitHub Actions, Zabbix
-* **Frontend:** HTML/CSS (BEM), SCSS
 
 ## Summary
 
