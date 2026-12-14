@@ -1,9 +1,9 @@
 # Hi there 👋
 
-I work full-time at Sinergium. In my free time, I study new things, ride a bike, and raise a Shiba Inu. 🐕
+I’m currently looking for new full-time opportunities, bringing experience from my previous role at Sinergium. Outside of work, I enjoy learning new things, riding my bike, and raising a Shiba Inu. 🐕
 
 _Building scalable infrastructure and leading cross-functional teams._
-* Head of Infrastructure at Sinergium (previously Head of Dev, TeamLead, Fullstack) / 4 years +
+* (ex) Head of Infrastructure at Sinergium (previously Head of Dev, TeamLead, Fullstack) / 4 years +
 * (ex) TeamLead Frontend Developer at G2R Company Ltd (AsiaOptom) / 6 years
 * (ex) Frontend Developer at Uralkam / 2 years
 * (ex) Frontend Developer at Brandomatic / 5 months
