@@ -16,7 +16,6 @@ _Building scalable infrastructure and leading cross-functional teams._
 ## Summary
 
 * 🔭 **I am actively looking for a new role** (Backend Developer, DevOps Engineer)
-<!-- * 🌱 I’m currently learning Django, Python, Debian, DevOps -->
 * 📫 How to reach me: [Telegram](https://t.me/exportDefault), [LinkedIn](https://linkedin.com/in/vkgrd)
 
 <!--
