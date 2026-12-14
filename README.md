@@ -16,15 +16,8 @@ _Building scalable infrastructure and leading cross-functional teams._
 ## Summary
 
 * 🔭 **I am actively looking for a new role** (Backend Developer, DevOps Engineer)
-* 🌱 I’m currently learning Django, Python, Debian, DevOps
+<!-- * 🌱 I’m currently learning Django, Python, Debian, DevOps -->
 * 📫 How to reach me: [Telegram](https://t.me/exportDefault), [LinkedIn](https://linkedin.com/in/vkgrd)
-
-## Training
-
-![Codewars](https://www.codewars.com/users/vkdg/badges/large)
-
-
-
 
 <!--
 **vkdg/vkdg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
