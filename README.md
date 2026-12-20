@@ -5,8 +5,6 @@ I’m currently looking for new full-time opportunities, bringing experience fro
 _Building scalable infrastructure and leading cross-functional teams._
 * (ex) Head of Infrastructure at Sinergium (previously Head of Dev, TeamLead, Fullstack) / 4 years +
 * (ex) TeamLead Frontend Developer at G2R Company Ltd (AsiaOptom) / 6 years
-* (ex) Frontend Developer at Uralkam / 2 years
-* (ex) Frontend Developer at Brandomatic / 5 months
 * (ex) System Administrator at Department of Education of Magnitogorsk. Center for advanced training and educational and methodical work. Department of Informatization / 1 year and 6 months
 
 ## Skills
