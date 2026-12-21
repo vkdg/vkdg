@@ -18,7 +18,7 @@ After serving as Head of Infrastructure and Head of Development, I am now lookin
 
 ### 📫 Let's connect
 * **Open to:** Middle or Senior Backend Developer, DevOps / SRE Engineer roles
-* **Telegram:** [@exportDefault](https://t.me/exportDefault)
+* **Telegram:** [@mden_dev](https://t.me/mden_dev)
 * **LinkedIn:** [linkedin.com/in/vkgrd](https://linkedin.com/in/vkgrd)
 
 ---
